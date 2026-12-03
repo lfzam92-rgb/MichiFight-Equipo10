@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/negro"
+    android:fillViewport="true"
+    tools:context=".PerfilActivity">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/txtTituloPerfil"
+            style="@style/TituloPixel"
+            android:text="@string/titulo_perfil"
+            android:textSize="22sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageView
+            android:id="@+id/imgFoto"
+            android:layout_width="140dp"
+            android:layout_height="140dp"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/caja_pixel"
+            android:contentDescription="@string/desc_foto"
+            android:padding="8dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/gato_pixel"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/txtTituloPerfil" />
+
+        <TextView
+            android:id="@+id/txtHintFoto"
+            style="@style/TextoPixel"
+            android:layout_marginTop="8dp"
+            android:gravity="center"
+            android:text="@string/hint_foto"
+            android:textColor="@color/gris"
+            android:textSize="7sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/imgFoto" />
+
+        <Button
+            android:id="@+id/btnFoto"
+            style="@style/BotonPixel"
+            android:layout_width="0dp"
+            android:text="@string/btn_tomar_foto"
+            android:textColor="@color/azul"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/txtHintFoto" />
+
+        <TextView
+            android:id="@+id/txtDatosGato"
+            style="@style/RecuadroPixel"
+            android:layout_width="0dp"
+            android:layout_marginTop="16dp"
+            android:lineSpacingExtra="8dp"
+            android:textSize="9sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/btnFoto" />
+
+        <Button
+            android:id="@+id/btnNuevoGato"
+            style="@style/BotonPixel"
+            android:layout_width="0dp"
+            android:layout_marginEnd="8dp"
+            android:text="@string/btn_nuevo_gato"
+            android:textColor="@color/rojo"
+            android:textSize="10sp"
+            app:layout_constraintEnd_toStartOf="@+id/btnRegresarPerfil"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/txtDatosGato" />
+
+        <Button
+            android:id="@+id/btnRegresarPerfil"
+            style="@style/BotonPixel"
+            android:layout_width="0dp"
+            android:layout_marginStart="8dp"
+            android:text="@string/btn_regresar"
+            android:textSize="10sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/btnNuevoGato"
+            app:layout_constraintTop_toBottomOf="@+id/txtDatosGato" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

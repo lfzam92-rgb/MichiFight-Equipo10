@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base blanco y negro -->
+    <color name="negro">#FF000000</color>
+    <color name="blanco">#FFFFFFFF</color>
+    <color name="gris">#FF808080</color>
+
+    <!-- Arcoíris para detalles -->
+    <color name="rojo">#FFFF3B3B</color>
+    <color name="naranja">#FFFF9F1C</color>
+    <color name="amarillo">#FFFFE600</color>
+    <color name="verde">#FF3BFF6B</color>
+    <color name="azul">#FF3BB2FF</color>
+    <color name="morado">#FFB46BFF</color>
+</resources>

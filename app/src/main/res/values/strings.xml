@@ -1,0 +1,133 @@
+<resources>
+    <string name="app_name">Michi Fight</string>
+    <string name="titulo_juego">MICHI\nFIGHT</string>
+    <string name="gatito_ascii">=^..^=</string>
+    <string name="btn_jugar">* JUGAR</string>
+    <string name="btn_mi_gato">* MI GATO</string>
+    <string name="btn_inventario">* INVENTARIO</string>
+    <string name="btn_historial">* HISTORIAL</string>
+    <string name="version">v1.0 - ISW211</string>
+    <string name="proximamente">Próximamente...</string>
+
+    <!-- Menu -->
+    <string name="bienvenida_sin_gato">Aún no tienes michi</string>
+    <string name="bienvenida_formato">%1$s  Nv.%2$d</string>
+    <string name="mi_gato_info">%1$s (%2$s) Nv.%3$d - %4$d monedas</string>
+
+    <!-- Crear gato -->
+    <string name="titulo_crear">CREA TU\nMICHI</string>
+    <string name="lbl_nombre">NOMBRE:</string>
+    <string name="hint_nombre">Michi</string>
+    <string name="lbl_clase">CLASE:</string>
+    <string name="clase_callejero">CALLEJERO</string>
+    <string name="clase_gordo">GORDO</string>
+    <string name="clase_siames">SIAMÉS</string>
+    <string name="stats_formato">VIDA:    %1$d\nATAQUE:  %2$d\nDEFENSA: %3$d</string>
+    <string name="btn_cancelar">CANCELAR</string>
+    <string name="btn_guardar">GUARDAR</string>
+    <string name="error_nombre">Escribe un nombre para tu michi</string>
+    <string name="gato_guardado">¡%1$s se unió a la pelea!</string>
+
+    <!-- Batalla -->
+    <string name="btn_atacar">ATACAR</string>
+    <string name="btn_curar">CURAR</string>
+    <string name="btn_objeto">OBJETO</string>
+    <string name="btn_huir">HUIR</string>
+    <string name="btn_continuar">CONTINUAR</string>
+    <string name="desc_rival">Gato rival</string>
+    <string name="desc_jugador">Tu gato</string>
+    <string name="hp_formato">HP %1$d/%2$d</string>
+    <string name="nombre_nivel_formato">%1$s Nv.%2$d</string>
+
+    <string name="msg_aparece">* ¡%1$s aparece en el callejón!</string>
+    <string name="msg_ataque">* %1$s usó ARAÑAZO.\n* Hizo %2$d de daño.</string>
+    <string name="msg_critico">* ¡GOLPE CRÍTICO!\n* %1$s hizo %2$d de daño.</string>
+    <string name="msg_curar">* %1$s se lamió las heridas.\n* +%2$d HP (quedan %3$d)</string>
+    <string name="msg_sin_curas">* Ya no puedes lamerte más en esta pelea.</string>
+    <string name="msg_huir_ok">* Escapaste por el tejado...</string>
+    <string name="msg_huir_falla">* ¡No pudiste escapar!</string>
+    <string name="msg_ataque_rival">* %1$s usó MORDIDA.\n* Te hizo %2$d de daño.</string>
+    <string name="msg_rival_cura">* %1$s comió una croqueta.\n* Recuperó %2$d HP.</string>
+    <string name="msg_victoria">* ¡%1$s ganó!\n* +%2$d monedas  +%3$d XP</string>
+    <string name="msg_subir_nivel">\n* ¡SUBISTE A Nv.%1$d!</string>
+    <string name="msg_derrota">* %1$s se desmayó...\n* Mañana será otro día.</string>
+
+    <!-- Rivales -->
+    <string name="rival_tuerto">Gato Tuerto</string>
+    <string name="rival_naranja">Gata Naranja</string>
+    <string name="rival_ninja">Michi Ninja</string>
+    <string name="rival_bigotes">Don Bigotes</string>
+    <string name="rival_fantasma">Gato Fantasma</string>
+    <string name="rival_sumo">Gato Sumo</string>
+    <string name="rival_tigre">Tigre de Azotea</string>
+    <string name="rival_rey">Rey Callejero</string>
+
+    <!-- Habilidades de rivales -->
+    <string name="msg_peligro">\n* ¡Cuidado! Es peligroso.</string>
+    <string name="msg_jefe">\n* ¡¡ES EL JEFE DEL CALLEJÓN!!</string>
+    <string name="msg_esquiva">* ¡%1$s esquivó tu ataque!</string>
+    <string name="msg_doble_golpe">* ¡%1$s atacó DOS veces!\n* Te hizo %2$d de daño.</string>
+    <string name="msg_vampiro">\n* Te robó %1$d HP.</string>
+    <string name="msg_furia">* ¡%1$s está FURIOSO!\n</string>
+
+    <!-- Inventario -->
+    <string name="titulo_inventario">INVENTARIO</string>
+    <string name="monedas_formato">MONEDAS: %1$d</string>
+    <string name="btn_comprar_formato">COMPRAR $%1$d</string>
+    <string name="btn_equipar">EQUIPAR</string>
+    <string name="btn_equipada">EQUIPADA</string>
+    <string name="btn_regresar">REGRESAR</string>
+    <string name="cantidad_formato">x%1$d</string>
+    <string name="arma_tuya">TUYA</string>
+    <string name="desc_curar">Cura %1$d HP</string>
+    <string name="desc_fuerza">+%1$d ATQ en la pelea</string>
+    <string name="desc_escudo">+%1$d DEF en la pelea</string>
+    <string name="desc_arma">+%1$d ATQ al equiparla</string>
+    <string name="toast_comprado">¡Compraste %1$s!</string>
+    <string name="toast_sin_monedas">No tienes suficientes monedas</string>
+    <string name="toast_equipada">%1$s equipada</string>
+    <string name="toast_desequipada">%1$s guardada</string>
+
+    <!-- Objetos en batalla -->
+    <string name="titulo_dialogo_objetos">¿Qué objeto usas?</string>
+    <string name="item_dialogo_formato">%1$s x%2$d</string>
+    <string name="btn_cerrar">CERRAR</string>
+    <string name="msg_sin_objetos">* No tienes pociones.\n* Compra en el INVENTARIO.</string>
+    <string name="msg_objeto_curar">* %1$s usó %2$s.\n* +%3$d HP</string>
+    <string name="msg_objeto_fuerza">* %1$s usó %2$s.\n* ¡+%3$d ATAQUE!</string>
+    <string name="msg_objeto_escudo">* %1$s usó %2$s.\n* ¡+%3$d DEFENSA!</string>
+    <string name="msg_arma">\n* Llevas %1$s (+%2$d ATQ)</string>
+
+    <!-- Historial -->
+    <string name="titulo_historial">HISTORIAL</string>
+    <string name="estadisticas_formato">VICTORIAS:   %1$d\nDERROTAS:    %2$d\nHUIDAS:      %3$d\nEFECTIVIDAD: %4$d%%\nMONEDAS:     %5$d</string>
+    <string name="historial_vacio">* Aún no has peleado.\n* ¡Ve al callejón!</string>
+    <string name="vs_formato">vs %1$s</string>
+    <string name="detalle_batalla_formato">%1$d turnos  +%2$d monedas</string>
+    <string name="btn_borrar">BORRAR</string>
+    <string name="confirmar_borrar_titulo">¿Borrar historial?</string>
+    <string name="confirmar_borrar_msg">Se eliminarán todas las batallas registradas.</string>
+    <string name="toast_historial_borrado">Historial borrado</string>
+
+    <!-- Ataque especial -->
+    <string name="especial_disponible">~ SACUDE EL CEL: ¡BUFIDO! ~</string>
+    <string name="especial_usado">~ BUFIDO USADO ~</string>
+    <string name="especial_sin_sensor">~ MANTÉN PRESIONADO: ¡BUFIDO! ~</string>
+    <string name="msg_bufido">* ¡%1$s soltó un BUFIDO!\n* %2$d de daño. ¡Ignora defensa!</string>
+
+    <!-- Perfil -->
+    <string name="titulo_perfil">MI GATO</string>
+    <string name="desc_foto">Foto de tu gato</string>
+    <string name="hint_foto">(Mantén presionada la foto para quitarla)</string>
+    <string name="btn_tomar_foto">TOMAR FOTO</string>
+    <string name="btn_nuevo_gato">NUEVO MICHI</string>
+    <string name="sin_arma">Ninguna</string>
+    <string name="perfil_formato">NOMBRE:  %1$s\nCLASE:   %2$s\nNIVEL:   %3$d\nXP:      %4$d/%5$d\nVIDA:    %6$d\nATAQUE:  %7$d\nDEFENSA: %8$d\nMONEDAS: %9$d\nARMA:    %10$s</string>
+    <string name="toast_foto_guardada">¡Foto guardada!</string>
+    <string name="toast_foto_quitada">Foto eliminada</string>
+    <string name="toast_sin_camara">No se encontró una app de cámara</string>
+    <string name="confirmar_nuevo_titulo">¿Nuevo michi?</string>
+    <string name="confirmar_nuevo_msg">Tu gato actual será reemplazado y su inventario se reiniciará.</string>
+    <string name="btn_si">SÍ</string>
+
+</resources>

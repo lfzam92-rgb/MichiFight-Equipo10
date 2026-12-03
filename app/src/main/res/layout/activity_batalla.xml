@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/negro"
+    android:padding="16dp"
+    tools:context=".BatallaActivity">
+
+    <!-- ===== RIVAL ===== -->
+    <TextView
+        android:id="@+id/txtNombreRival"
+        style="@style/TextoPixel"
+        android:textSize="12sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ProgressBar
+        android:id="@+id/barraVidaRival"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="0dp"
+        android:layout_height="16dp"
+        android:layout_marginTop="8dp"
+        android:progressDrawable="@drawable/barra_vida"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/txtNombreRival" />
+
+    <TextView
+        android:id="@+id/txtHpRival"
+        style="@style/TextoPixel"
+        android:layout_marginTop="6dp"
+        android:textSize="10sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/barraVidaRival" />
+
+    <ImageView
+        android:id="@+id/imgRival"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:layout_marginTop="8dp"
+        android:contentDescription="@string/desc_rival"
+        android:src="@drawable/gato_pixel"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/txtHpRival" />
+
+    <!-- ===== CUADRO DE DIÁLOGO ===== -->
+    <TextView
+        android:id="@+id/txtDialogo"
+        style="@style/RecuadroPixel"
+        android:layout_width="0dp"
+        android:layout_height="160dp"
+        android:layout_marginTop="16dp"
+        android:gravity="top|start"
+        android:textSize="10sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/imgRival" />
+
+    <!-- ===== JUGADOR ===== -->
+    <ImageView
+        android:id="@+id/imgJugador"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:layout_marginTop="16dp"
+        android:contentDescription="@string/desc_jugador"
+        android:src="@drawable/gato_pixel"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/txtDialogo" />
+
+    <TextView
+        android:id="@+id/txtNombreJugador"
+        style="@style/TextoPixel"
+        android:layout_marginStart="12dp"
+        android:textSize="12sp"
+        app:layout_constraintStart_toEndOf="@+id/imgJugador"
+        app:layout_constraintTop_toTopOf="@+id/imgJugador" />
+
+    <ProgressBar
+        android:id="@+id/barraVidaJugador"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="0dp"
+        android:layout_height="16dp"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="8dp"
+        android:progressDrawable="@drawable/barra_vida"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/imgJugador"
+        app:layout_constraintTop_toBottomOf="@+id/txtNombreJugador" />
+
+    <TextView
+        android:id="@+id/txtHpJugador"
+        style="@style/TextoPixel"
+        android:layout_marginTop="6dp"
+        android:textSize="10sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/barraVidaJugador" />
+
+    <TextView
+        android:id="@+id/txtEspecial"
+        style="@style/TextoPixel"
+        android:layout_marginTop="10dp"
+        android:padding="6dp"
+        android:text="@string/especial_disponible"
+        android:textColor="@color/morado"
+        android:textSize="9sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/txtHpJugador" />
+
+    <!-- ===== BOTONES (fila de arriba) ===== -->
+    <Button
+        android:id="@+id/btnAtacar"
+        style="@style/BotonPixel"
+        android:layout_width="0dp"
+        android:layout_marginEnd="8dp"
+        android:text="@string/btn_atacar"
+        android:textColor="@color/rojo"
+        android:textSize="12sp"
+        app:layout_constraintBottom_toTopOf="@+id/btnObjeto"
+        app:layout_constraintEnd_toStartOf="@+id/btnCurar"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <Button
+        android:id="@+id/btnCurar"
+        style="@style/BotonPixel"
+        android:layout_width="0dp"
+        android:layout_marginStart="8dp"
+        android:text="@string/btn_curar"
+        android:textColor="@color/verde"
+        android:textSize="12sp"
+        app:layout_constraintBottom_toTopOf="@+id/btnHuir"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/btnAtacar" />
+
+    <!-- ===== BOTONES (fila de abajo) ===== -->
+    <Button
+        android:id="@+id/btnObjeto"
+        style="@style/BotonPixel"
+        android:layout_width="0dp"
+        android:layout_marginEnd="8dp"
+        android:text="@string/btn_objeto"
+        android:textColor="@color/azul"
+        android:textSize="12sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/btnHuir"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <Button
+        android:id="@+id/btnHuir"
+        style="@style/BotonPixel"
+        android:layout_width="0dp"
+        android:layout_marginStart="8dp"
+        android:text="@string/btn_huir"
+        android:textColor="@color/amarillo"
+        android:textSize="12sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/btnObjeto" />
+
+    <!-- Aparece solo cuando termina la pelea -->
+    <Button
+        android:id="@+id/btnContinuar"
+        style="@style/BotonPixel"
+        android:layout_width="0dp"
+        android:text="@string/btn_continuar"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,11 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.MichiFight" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@color/negro</item>
+        <item name="android:statusBarColor">@color/negro</item>
+        <item name="android:navigationBarColor">@color/negro</item>
+        <item name="colorControlNormal">@color/blanco</item>
+        <item name="colorControlActivated">@color/amarillo</item>
+    </style>
+
+    <style name="Theme.MichiFight" parent="Base.Theme.MichiFight" />
+</resources>

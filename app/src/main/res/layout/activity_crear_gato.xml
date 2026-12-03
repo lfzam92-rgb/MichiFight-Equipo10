@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/negro"
+    android:padding="24dp"
+    tools:context=".CrearGatoActivity">
+
+    <TextView
+        android:id="@+id/txtTituloCrear"
+        style="@style/TituloPixel"
+        android:layout_marginTop="16dp"
+        android:lineSpacingExtra="10dp"
+        android:text="@string/titulo_crear"
+        android:textSize="24sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/lblNombre"
+        style="@style/TextoPixel"
+        android:layout_marginTop="32dp"
+        android:text="@string/lbl_nombre"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/txtTituloCrear" />
+
+    <EditText
+        android:id="@+id/edtNombreGato"
+        style="@style/CajaTextoPixel"
+        android:layout_width="0dp"
+        android:layout_marginTop="12dp"
+        android:hint="@string/hint_nombre"
+        android:importantForAutofill="no"
+        android:inputType="textCapWords"
+        android:maxLength="10"
+        android:singleLine="true"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/lblNombre" />
+
+    <TextView
+        android:id="@+id/lblClase"
+        style="@style/TextoPixel"
+        android:layout_marginTop="28dp"
+        android:text="@string/lbl_clase"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/edtNombreGato" />
+
+    <RadioGroup
+        android:id="@+id/rgpClase"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/lblClase">
+
+        <RadioButton
+            android:id="@+id/rbtCallejero"
+            style="@style/RadioPixel"
+            android:checked="true"
+            android:tag="CALLEJERO"
+            android:text="@string/clase_callejero" />
+
+        <RadioButton
+            android:id="@+id/rbtGordo"
+            style="@style/RadioPixel"
+            android:tag="GORDO"
+            android:text="@string/clase_gordo" />
+
+        <RadioButton
+            android:id="@+id/rbtSiames"
+            style="@style/RadioPixel"
+            android:tag="SIAMES"
+            android:text="@string/clase_siames" />
+    </RadioGroup>
+
+    <TextView
+        android:id="@+id/txtStats"
+        style="@style/RecuadroPixel"
+        android:layout_width="0dp"
+        android:layout_marginTop="20dp"
+        android:textColor="@color/verde"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/rgpClase" />
+
+    <Button
+        android:id="@+id/btnCancelar"
+        style="@style/BotonPixel"
+        android:layout_width="0dp"
+        android:layout_marginEnd="8dp"
+        android:text="@string/btn_cancelar"
+        android:textSize="11sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/btnGuardar"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <Button
+        android:id="@+id/btnGuardar"
+        style="@style/BotonPixel"
+        android:layout_width="0dp"
+        android:layout_marginStart="8dp"
+        android:text="@string/btn_guardar"
+        android:textSize="11sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/btnCancelar" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

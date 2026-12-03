@@ -1,0 +1,23 @@
+# Archivos generados por Gradle / Android Studio
+.gradle/
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+
+# Configuración local (contiene la ruta del SDK de cada computadora)
+local.properties
+
+# Configuración del IDE
+.idea/
+*.iml
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
